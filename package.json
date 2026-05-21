@@ -1,0 +1,22 @@
+{
+  "name": "playwright-cross-browser-suite",
+  "version": "1.0.0",
+  "description": "Cross-browser and cross-device test suite using Playwright - Chromium, Firefox, WebKit, and mobile viewports",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project='Mobile Chrome' --project='Mobile Safari'",
+    "test:tablet": "playwright test --project='iPad'",
+    "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
